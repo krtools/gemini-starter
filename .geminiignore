@@ -1,5 +1,4 @@
-# Rename this file to .geminiignore and drop into the root of each project.
-# Patterns here are excluded from Gemini CLI's context. Tighter exclusions = better answers.
+# Excluded from Gemini CLI's context. Tighter exclusions = better answers.
 
 # Dependencies
 node_modules/

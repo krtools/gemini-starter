@@ -1,0 +1,52 @@
+{
+  "general": {
+    "defaultApprovalMode": "default",
+    "enableAutoUpdate": true,
+    "plan": {
+      "enabled": true,
+      "modelRouting": true
+    }
+  },
+  "ui": {
+    "hideFooter": false,
+    "showMemoryUsage": true,
+    "inlineThinkingMode": "off"
+  },
+  "model": {
+    "maxSessionTurns": -1,
+    "compressionThreshold": 0.5
+  },
+  "context": {
+    "fileName": ["GEMINI.md", "AGENTS.md"],
+    "loadMemoryFromIncludeDirectories": true,
+    "fileFiltering": {
+      "respectGitIgnore": true,
+      "respectGeminiIgnore": true
+    }
+  },
+  "tools": {
+    "useRipgrep": true,
+    "shell": {
+      "enableInteractiveShell": true
+    }
+  },
+  "security": {
+    "folderTrust": {
+      "enabled": true
+    },
+    "disableYoloMode": false
+  },
+  "skills": {
+    "enabled": true
+  },
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp"]
+    }
+  }
+}

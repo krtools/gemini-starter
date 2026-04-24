@@ -24,7 +24,7 @@ Do NOT activate for: UI scaffolding, CRUD routes that just pass data through, ob
 1. **Identify the implementation target.** Which file(s) will contain the logic? The rules doc lives next to it as `<file>.rules.md` (e.g. `src/refunds.ts` → `src/refunds.rules.md`). If the logic spans many files, put it in `docs/rules/<domain>.md` instead.
 2. **Extract rules from sources.** Read the spec, any linked policy docs, the ticket, and relevant prior conversation. Enumerate every rule and invariant you find. Cite the source for each.
 3. **Flag assumptions explicitly.** Any time you filled in a gap, mark it `ASSUMED` and ask the user to confirm before proceeding.
-4. **Fill out the template** at `template.md`. Give every rule, invariant, and edge case a stable ID (`R1`, `I1`, `E1`) so tests and reviewers can cite them.
+4. **Fill out the template** at `assets/template.md`. Give every rule, invariant, and edge case a stable ID (`R1`, `I1`, `E1`) so tests and reviewers can cite them.
 5. **Stop and present to the user.** Do not write implementation code until the user confirms the rules doc. This is the checkpoint — skipping it defeats the purpose.
 6. **Keep the doc in sync.** When logic changes, update the doc first, then the code. The doc is the source of truth.
 
@@ -39,7 +39,7 @@ Every rules doc MUST have:
 - **Assumptions** — anything you filled in without confirmation, numbered, awaiting user sign-off
 - **Out of scope** — explicitly-excluded cases, to prevent scope creep
 
-See `template.md` for the exact structure to copy.
+See `assets/template.md` for the exact structure to copy.
 
 # The hard rules
 
